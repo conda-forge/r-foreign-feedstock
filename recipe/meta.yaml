@@ -3,7 +3,7 @@
 
 package:
   name: r-foreign
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fdf6c2c6077659a7dc069e58528d3c7cd93b6571c708d98994565386afce5298
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
